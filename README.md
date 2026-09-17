@@ -32,10 +32,10 @@ docker compose up --build
 
 | Role    | Email                              | Password        |
 |---------|-------------------------------------|-----------------|
-| Admin   | admin@digitaltwin.demo              | AdminPass123    |
+|*Admin   | admin@digitaltwin.demo              | AdminPass123    |
 | Doctor  | dr.sharma@digitaltwin.demo          | DoctorPass123   |
 | Doctor  | dr.rao@digitaltwin.demo             | DoctorPass123   |
-| Patient | priya.patient@digitaltwin.demo      | PatientPass123  |
+|*Patient | priya.patient@digitaltwin.demo      | PatientPass123  |
 | Patient | rahul.patient@digitaltwin.demo      | PatientPass123  |
 | Patient | sana.patient@digitaltwin.demo       | PatientPass123  |
 | Patient | arjun.patient@digitaltwin.demo      | PatientPass123  |
