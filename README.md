@@ -113,4 +113,4 @@ synthetic and marked as such in the docs below.
 - **Admin accounts are never created through the API at all** - only `backend/app/seed.py` provisions the
   initial admin directly in the database, matching standard practice for a system with escalated privileges.
 - In production, the backend refuses to start if `ENVIRONMENT=production` and `JWT_SECRET` is missing, one of
-  the known placeholder values, or under 32 characters (`app/core/config.py`)
+  the known placeholder values, or under 32 characters. (`app/core/config.py`)
